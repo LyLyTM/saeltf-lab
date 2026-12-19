@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saeltf-lab"
+version = "0.1.0"
+description = "Toy simulation of executable SAE-feature annotations (monotone LTF over token literals) vs natural-language descriptions at natural prevalence (arXiv:2612.29416)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["saeltf_lab"]
